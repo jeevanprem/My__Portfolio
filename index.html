@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jeevan Prem | Computer Science Engineering • Data Science • ML</title>
+  <meta name="description"
+    content="Portfolio of Jeevan Prem - Computer Science Engineering student at Katihar Engineering College and BS in Data Science candidate at IIT Madras. Proficient in Python, Machine Learning, data analysis, and web development.">
+
+  <!-- Google Fonts: Editorial Serif + Modern Geometric Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800;900&family=Playfair+Display:ital,wght@0,600;0,800;1,400;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="luxury-theme">
+  <!-- Minimalist Luxury Preloader -->
+  <div id="loader" class="loader">
+    <div class="loader-content">
+      <div class="loader-brand">
+        <span class="loader-sub">PORTFOLIO</span>
+        <h2 class="loader-title">JEEVAN PREM</h2>
+      </div>
+      <div class="spinner"></div>
+      <div class="progress-bar-container">
+        <div id="progress-bar" class="progress-bar"></div>
+      </div>
+      <div id="progress-text" class="progress-text">0%</div>
+    </div>
+  </div>
+
+  <!-- Ambient Glow Elements -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+  <div class="ambient-glow glow-3"></div>
+
+  <!-- Top Navigation Bar -->
+  <header class="navbar-wrapper" id="navbar">
+    <nav class="navbar">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-mark">JP</span>
+        <span class="logo-text">JEEVAN PREM</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero" class="nav-item active">Home</a></li>
+        <li><a href="#about" class="nav-item">About</a></li>
+        <li><a href="#experience" class="nav-item">Experience</a></li>
+        <li><a href="#skills" class="nav-item">Skills</a></li>
+        <li><a href="#projects" class="nav-item">Projects</a></li>
+        <li><a href="#education" class="nav-item">Education</a></li>
+        <li><a href="#contact" class="nav-item nav-cta-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <div class="status-badge">
+          <span class="status-dot"></span>
+          <span class="status-text">Available for Roles</span>
+        </div>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO SECTION: Editorial Poster & Interactive 3D Canvas Scroll Scrub Track -->
+    <div id="hero-scroll-track" class="hero-scroll-track">
+      <section id="hero" class="hero-section">
+        <!-- Background Big Typography layers -->
+        <div class="hero-bg-text-layer" aria-hidden="true">
+          <span class="big-text big-text-top">PORTFOLIO</span>
+          <span class="big-text big-text-bottom">DEVELOPER</span>
+        </div>
+
+        <div class="hero-container">
+          <!-- Left Editorial Tagline Column -->
+          <div class="hero-editorial-left">
+            <div class="pill-tag glow-pill">CREATIVE DEVELOPER</div>
+            <div class="hero-roles-stack">
+              <span class="role-highlight">ML</span>
+              <span class="role-highlight">DS</span>
+              <span class="role-highlight">WEB</span>
+            </div>
+            <p class="hero-location-tag">BEGUSARAI, INDIA • IIT MADRAS</p>
+          </div>
+
+          <!-- Center 3D Interactive Canvas Stage -->
+          <div class="hero-canvas-stage" id="hero-canvas-stage">
+            <div class="canvas-3d-card" id="canvas-card">
+              <div class="canvas-overlay-glow"></div>
+              <canvas id="animation-canvas"></canvas>
+              <div class="canvas-reflection"></div>
+              <div class="interactive-hint">
+                <span class="hint-icon">✦</span> Scroll or move cursor to interact
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Headline & Bio Column -->
+          <div class="hero-editorial-right">
+            <div class="hero-brand-block">
+              <span class="hero-label">PORTFOLIO 2026</span>
+              <h1 class="hero-name">JEEVAN<br><span class="accent-title">PREM</span></h1>
+            </div>
+
+            <div class="hero-subtitle-box">
+              <p class="hero-subtitle">COMPUTER SCIENCE ENGINEERING • DATA SCIENCE • MACHINE LEARNING</p>
+            </div>
+
+            <p class="hero-bio">
+              Computer Science Engineering student at Katihar Engineering College and BS in Data Science candidate at
+              IIT Madras. Proficient in Python, Machine Learning, data analysis, and web development.
+            </p>
+
+            <div class="hero-cta-group">
+              <a href="#projects" class="btn btn-primary">
+                <span>View Projects</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="#contact" class="btn btn-secondary">
+                <span>Get in Touch</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Scroll Indicator -->
+        <a href="#about" class="scroll-down-indicator" aria-label="Scroll down to About section">
+          <span class="scroll-text">SCROLL TO DISCOVER</span>
+          <div class="scroll-mouse">
+            <div class="scroll-wheel"></div>
+          </div>
+        </a>
+      </section>
+    </div>
+
+    <!-- ABOUT SECTION: Editorial Magazine Layout with IIT Madras Highlight -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-number">01</span>
+          <div class="section-title-wrap">
+            <span class="section-category">KNOW MORE</span>
+            <h2 class="section-title">ABOUT ME</h2>
+          </div>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left: Big Editorial Card with Image Cutout -->
+          <div class="about-portrait-card reveal-on-scroll">
+            <div class="about-frame-wrapper">
+              <div class="about-image-frame">
+                <img src="ezgif-2dbe19f5f2783d46-jpg/ezgif-frame-090.jpg" alt="Jeevan Prem portrait"
+                  class="about-photo">
+                <div class="about-frame-glow"></div>
+              </div>
+              <div class="about-badge-floating">
+                <span class="badge-role">Jeevan Prem</span>
+                <span class="badge-sub">Full Stack & ML</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Bio + High-Impact IIT Madras & CGPA Card -->
+          <div class="about-content-card reveal-on-scroll">
+            <div class="editorial-quote-box">
+              <span class="quote-symbol">“</span>
+              <p class="about-lead">
+                I am a <strong>Computer Science Engineering student</strong> at Katihar Engineering College and a
+                <strong>BS in Data Science candidate</strong> at IIT Madras.
+              </p>
+            </div>
+
+            <p class="about-text">
+              Experienced in building ML models, scalable web applications, and interactive user interfaces, I am
+              proficient in Python, Machine Learning, data analysis, and web development—seeking roles in Software
+              Development, Data Science, or Machine Learning.
+            </p>
+
+            <!-- Education & CGPA Highlight Box -->
+            <div class="iit-highlight-panel">
+              <div class="iit-header">
+                <div class="iit-crest-pill">IIT MADRAS</div>
+                <span class="iit-badge">2024 – 2028</span>
+              </div>
+              <h3 class="iit-institution">Indian Institute of Technology Madras (IIT Madras)</h3>
+              <p class="iit-degree">Bachelor of Science (BS) – Data Science and Applications</p>
+
+              <!-- Prominent CGPA Visual Element -->
+              <div class="cgpa-card-container">
+                <div class="cgpa-number-box">
+                  <span class="cgpa-value">7.88</span>
+                  <span class="cgpa-scale">/ 10</span>
+                </div>
+                <div class="cgpa-meta">
+                  <span class="cgpa-tag">ACADEMIC STANDING</span>
+                  <span class="cgpa-label">GPA: 7.88 / 10.0 • Dual Program with B.Tech CSE (8.48 / 10.0)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION: Timeline Inspired by Reference Steps Panel -->
+    <section id="experience" class="section experience-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-number">02</span>
+          <div class="section-title-wrap">
+            <span class="section-category">CAREER PATHWAY</span>
+            <h2 class="section-title">WORK EXPERIENCE</h2>
+          </div>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="experience-showcase reveal-on-scroll">
+          <div class="experience-card-featured">
+            <div class="exp-card-header">
+              <div class="exp-company-info">
+                <span class="exp-pill">INTERNSHIP</span>
+                <h3 class="exp-role">Web Development Intern</h3>
+                <h4 class="exp-company">Invigo InfoTech</h4>
+              </div>
+              <div class="exp-duration-badge">
+                <span class="duration-hours">2025</span>
+                <span class="duration-label">22 NOV – 2 DEC</span>
+              </div>
+            </div>
+
+            <div class="exp-divider"></div>
+
+            <div class="exp-milestones-grid">
+              <div class="exp-step-item">
+                <div class="step-num-pill">STEP 01</div>
+                <h5>Responsive Web Pages</h5>
+                <p>Developed and maintained responsive web pages using HTML, CSS, and JavaScript.</p>
+              </div>
+
+              <div class="exp-step-item">
+                <div class="step-num-pill">STEP 02</div>
+                <h5>Frontend Issue Resolution</h5>
+                <p>Identified and resolved frontend issues to improve website functionality.</p>
+              </div>
+
+              <div class="exp-step-item">
+                <div class="step-num-pill">STEP 03</div>
+                <h5>Team Collaboration</h5>
+                <p>Collaborated with team members to support development tasks and project requirements.</p>
+              </div>
+
+              <div class="exp-step-item">
+                <div class="step-num-pill">STEP 04</div>
+                <h5>Core Web Stack</h5>
+                <p>Applied HTML, CSS, and JavaScript across responsive layouts and frontend enhancements.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS MATRIX: Categorized & 3D Glowing Cards -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-number">03</span>
+          <div class="section-title-wrap">
+            <span class="section-category">EXPERTISE</span>
+            <h2 class="section-title">SKILLS & TECHNOLOGIES</h2>
+          </div>
+          <div class="section-line"></div>
+        </div>
+
+        <!-- Skills Filter Tabs -->
+        <div class="skills-filter-nav reveal-on-scroll">
+          <button class="filter-btn active" data-filter="all">All Skills</button>
+          <button class="filter-btn" data-filter="languages">Languages</button>
+          <button class="filter-btn" data-filter="frameworks">Web Development</button>
+          <button class="filter-btn" data-filter="ml-data">ML & Data Science</button>
+          <button class="filter-btn" data-filter="tools">Developer Tools</button>
+          <button class="filter-btn" data-filter="soft-skills">Soft Skills & Interests</button>
+        </div>
+
+        <div class="skills-deck">
+          <!-- Category 1: Programming Languages -->
+          <div class="skill-category-card reveal-on-scroll" data-category="languages">
+            <div class="cat-card-header">
+              <span class="cat-icon">⚡</span>
+              <h3>Programming Languages</h3>
+            </div>
+            <div class="skill-chips-wrap">
+              <span class="skill-chip">Python</span>
+              <span class="skill-chip">Java</span>
+              <span class="skill-chip">C</span>
+              <span class="skill-chip">JavaScript</span>
+              <span class="skill-chip">HTML5</span>
+              <span class="skill-chip">CSS3</span>
+            </div>
+          </div>
+
+          <!-- Category 2: Web Development -->
+          <div class="skill-category-card reveal-on-scroll" data-category="frameworks">
+            <div class="cat-card-header">
+              <span class="cat-icon">🛠️</span>
+              <h3>Web Development</h3>
+            </div>
+            <div class="skill-chips-wrap">
+              <span class="skill-chip">Vue.js 3</span>
+              <span class="skill-chip">Flask</span>
+              <span class="skill-chip">Bootstrap 5</span>
+              <span class="skill-chip">Vite</span>
+              <span class="skill-chip">REST APIs</span>
+              <span class="skill-chip">JWT</span>
+              <span class="skill-chip">SQLAlchemy</span>
+            </div>
+          </div>
+
+          <!-- Category 3: Machine Learning & Data Science -->
+          <div class="skill-category-card reveal-on-scroll" data-category="ml-data">
+            <div class="cat-card-header">
+              <span class="cat-icon">🧠</span>
+              <h3>Machine Learning & Data Science</h3>
+            </div>
+            <div class="skill-chips-wrap">
+              <span class="skill-chip highlight-chip">Scikit-learn</span>
+              <span class="skill-chip highlight-chip">XGBoost</span>
+              <span class="skill-chip highlight-chip">LightGBM</span>
+              <span class="skill-chip">Pandas</span>
+              <span class="skill-chip">NumPy</span>
+              <span class="skill-chip">Matplotlib</span>
+              <span class="skill-chip">EDA</span>
+              <span class="skill-chip">Hyperparameter Tuning</span>
+            </div>
+          </div>
+
+          <!-- Category 4: Developer Tools & Technologies -->
+          <div class="skill-category-card reveal-on-scroll" data-category="tools">
+            <div class="cat-card-header">
+              <span class="cat-icon">🚀</span>
+              <h3>Developer Tools & Tech</h3>
+            </div>
+            <div class="skill-chips-wrap">
+              <span class="skill-chip">Git</span>
+              <span class="skill-chip">GitHub</span>
+              <span class="skill-chip">Celery</span>
+              <span class="skill-chip">Redis</span>
+              <span class="skill-chip">VS Code</span>
+              <span class="skill-chip">Jupyter Notebook</span>
+              <span class="skill-chip">Google Colab</span>
+            </div>
+          </div>
+
+          <!-- Category 5: Soft Skills -->
+          <div class="skill-category-card reveal-on-scroll" data-category="soft-skills">
+            <div class="cat-card-header">
+              <span class="cat-icon">🤝</span>
+              <h3>Soft Skills</h3>
+            </div>
+            <div class="skill-chips-wrap">
+              <span class="skill-chip">Problem Solving</span>
+              <span class="skill-chip">Analytical Thinking</span>
+              <span class="skill-chip">Teamwork</span>
+              <span class="skill-chip">Communication</span>
+              <span class="skill-chip">Adaptability</span>
+              <span class="skill-chip">Time Management</span>
+              <span class="skill-chip">Continuous Learning</span>
+            </div>
+          </div>
+
+          <!-- Category 6: Areas of Interest -->
+          <div class="skill-category-card reveal-on-scroll" data-category="soft-skills">
+            <div class="cat-card-header">
+              <span class="cat-icon">🎯</span>
+              <h3>Areas of Interest</h3>
+            </div>
+            <div class="skill-chips-wrap">
+              <span class="skill-chip">Machine Learning</span>
+              <span class="skill-chip">Data Science</span>
+              <span class="skill-chip">Artificial Intelligence</span>
+              <span class="skill-chip">Software Development</span>
+              <span class="skill-chip">Web Technologies</span>
+              <span class="skill-chip">Competitive Chess</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS GALLERY: Editorial Showcase Inspired by Reference Panels -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-number">04</span>
+          <div class="section-title-wrap">
+            <span class="section-category">CURATED WORKS</span>
+            <h2 class="section-title">FEATURED PROJECTS</h2>
+          </div>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="projects-gallery">
+          <!-- PROJECT 01: Flagship Hospital Management System (Full-Stack Web App) -->
+          <article class="project-card project-card-flagship reveal-on-scroll" data-tilt>
+            <div class="project-card-inner">
+              <div class="project-header-bar">
+                <span class="project-index">01 / FULL-STACK WEB APP</span>
+                <div class="project-grade-pill s-grade">
+                  <span class="grade-star">★</span> Full-Stack SPA
+                </div>
+              </div>
+
+              <div class="project-body-grid">
+                <div class="project-info-side">
+                  <h3 class="project-title">Hospital Management System (Full-Stack Web App)</h3>
+                  <div class="project-tags">
+                    <span class="p-tag">Vue.js 3</span>
+                    <span class="p-tag">Vite</span>
+                    <span class="p-tag">Bootstrap 5</span>
+                    <span class="p-tag">Flask</span>
+                    <span class="p-tag">Celery</span>
+                    <span class="p-tag">Redis</span>
+                    <span class="p-tag">JWT</span>
+                  </div>
+
+                  <p class="project-desc">
+                    Built a decoupled SPA with Vue.js 3 and Bootstrap 5, featuring three role-based portals (Admin,
+                    Doctor, Patient) secured via JWT.
+                  </p>
+
+                  <div class="project-highlights">
+                    <div class="p-highlight-item">
+                      <span class="p-dot"></span>
+                      <span>Designed an interactive 7-day color-coded availability grid for real-time appointment
+                        booking and department-based doctor search.</span>
+                    </div>
+                    <div class="p-highlight-item">
+                      <span class="p-dot"></span>
+                      <span>Integrated <strong>Celery</strong> and <strong>Redis</strong> for async background tasks,
+                        automated email notifications, scheduled reminders, and PDF report exports.</span>
+                    </div>
+                  </div>
+
+                  <div class="project-meta-eval">
+                    <span class="eval-title">Key Architecture:</span>
+                    <span class="eval-badge">Role-Based Portals • Async Task Queue</span>
+                  </div>
+                </div>
+
+                <div class="project-visual-side">
+                  <div class="project-mockup-frame">
+                    <div class="mockup-header-dots">
+                      <span></span><span></span><span></span>
+                    </div>
+                    <div class="parking-slots-grid">
+                      <div class="p-slot available"> Doctor 1 </div>
+                      <div class="p-slot occupied">Patient 1 (Need for Check-in)</div>
+                      <div class="p-slot available">Doctor 2</div>
+                      <div class="p-slot available">Doctor 3</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 02: Workstation Rental Price Tier Prediction (Machine Learning) -->
+          <article class="project-card project-card-secondary reveal-on-scroll" data-tilt>
+            <div class="project-card-inner">
+              <div class="project-header-bar">
+                <span class="project-index">02 / MACHINE LEARNING</span>
+                <div class="project-grade-pill a-grade">
+                  <span class="grade-star">★</span> Classification Model
+                </div>
+              </div>
+
+              <div class="project-body-grid">
+                <div class="project-info-side">
+                  <h3 class="project-title">Workstation Rental Price Tier Prediction</h3>
+                  <div class="project-tags">
+                    <span class="p-tag">Python</span>
+                    <span class="p-tag">XGBoost</span>
+                    <span class="p-tag">LightGBM</span>
+                    <span class="p-tag">Scikit-learn</span>
+                    <span class="p-tag">EDA</span>
+                    <span class="p-tag">Macro F1</span>
+                  </div>
+
+                  <p class="project-desc">
+                    Developed a classification model to predict workstation rental price tiers using structured data
+                    with XGBoost and LightGBM.
+                  </p>
+
+                  <div class="project-highlights">
+                    <div class="p-highlight-item">
+                      <span class="p-dot"></span>
+                      <span>Executed EDA, feature engineering, and missing-value treatment on structured rental
+                        data.</span>
+                    </div>
+                    <div class="p-highlight-item">
+                      <span class="p-dot"></span>
+                      <span>Performed hyperparameter tuning and Macro F1-score optimization for multi-tier prediction
+                        accuracy.</span>
+                    </div>
+                  </div>
+
+                  <div class="project-meta-eval">
+                    <span class="eval-title">Optimization Metric:</span>
+                    <span class="eval-badge">Macro F1-Score Optimization</span>
+                  </div>
+                </div>
+
+                <div class="project-visual-side">
+                  <div class="project-mockup-frame">
+                    <div class="mockup-header-dots">
+                      <span></span><span></span><span></span>
+                    </div>
+                    <div class="mockup-content-mock">
+                      <div class="mock-chart-row">
+                        <div class="mock-bar b1"></div>
+                        <div class="mock-bar b2"></div>
+                        <div class="mock-bar b3"></div>
+                      </div>
+                      <div class="mock-data-lines">
+                        <div class="mock-line l1"></div>
+                        <div class="mock-line l2"></div>
+                        <div class="mock-line l3"></div>
+                      </div>
+                      <div class="mock-tag-row">
+                        <span class="m-pill">XGBoost</span>
+                        <span class="m-pill">LightGBM</span>
+                        <span class="m-pill">Macro F1 Tuned</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECH STACK WALL: Interactive Floating Badges -->
+    <section class="section tech-wall-section">
+      <div class="container">
+        <div class="tech-wall-header">
+          <span class="pill-tag">ECOSYSTEM</span>
+          <h3 class="tech-wall-title">CORE TECHNOLOGIES & TOOL WALL</h3>
+        </div>
+
+        <div class="floating-tech-grid reveal-on-scroll">
+          <div class="tech-pill">Python</div>
+          <div class="tech-pill">Java</div>
+          <div class="tech-pill">C</div>
+          <div class="tech-pill">JavaScript</div>
+          <div class="tech-pill">HTML5</div>
+          <div class="tech-pill">CSS3</div>
+          <div class="tech-pill">Vue.js 3</div>
+          <div class="tech-pill">Flask</div>
+          <div class="tech-pill">Bootstrap 5</div>
+          <div class="tech-pill">Vite</div>
+          <div class="tech-pill">REST APIs</div>
+          <div class="tech-pill">JWT</div>
+          <div class="tech-pill">SQLAlchemy</div>
+          <div class="tech-pill">Scikit-learn</div>
+          <div class="tech-pill">XGBoost</div>
+          <div class="tech-pill">LightGBM</div>
+          <div class="tech-pill">Pandas</div>
+          <div class="tech-pill">NumPy</div>
+          <div class="tech-pill">Matplotlib</div>
+          <div class="tech-pill">Celery</div>
+          <div class="tech-pill">Redis</div>
+          <div class="tech-pill">Git</div>
+          <div class="tech-pill">GitHub</div>
+          <div class="tech-pill">VS Code</div>
+          <div class="tech-pill">Jupyter Notebook</div>
+          <div class="tech-pill">Google Colab</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & CERTIFICATIONS SECTION -->
+    <section id="education" class="section education-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-number">05</span>
+          <div class="section-title-wrap">
+            <span class="section-category">ACADEMIC BACKGROUND</span>
+            <h2 class="section-title">EDUCATION & ACHIEVEMENTS</h2>
+          </div>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="edu-cert-grid">
+          <!-- Education Card -->
+          <div class="editorial-card edu-card reveal-on-scroll">
+            <div class="card-tag">DUAL DEGREE PROGRAMS</div>
+            <div class="edu-top-row">
+              <h3 class="edu-inst">Katihar Engineering College, Katihar</h3>
+              <span class="edu-year">2024 – 2028</span>
+            </div>
+            <h4 class="edu-program">Bachelor of Technology (B.Tech) – Computer Science and Engineering • Bihar
+              Engineering University, Patna</h4>
+
+            <div class="edu-cgpa-display">
+              <div class="cgpa-badge-glow">
+                <span class="cgpa-digit">8.48</span>
+                <span class="cgpa-denom">/ 10</span>
+              </div>
+              <div class="cgpa-text-side">
+                <strong>Academic Standing: 8.48 / 10.0 GPA</strong>
+                <p>Undergraduate program in Computer Science and Engineering at Katihar Engineering College, Katihar.
+                </p>
+              </div>
+            </div>
+
+            <div class="edu-top-row" style="margin-top: 2rem;">
+              <h3 class="edu-inst">Indian Institute of Technology Madras (IIT Madras)</h3>
+              <span class="edu-year">2024 – 2028</span>
+            </div>
+            <h4 class="edu-program">Bachelor of Science (BS) – Data Science and Applications</h4>
+
+            <div class="edu-cgpa-display">
+              <div class="cgpa-badge-glow">
+                <span class="cgpa-digit">7.88</span>
+                <span class="cgpa-denom">/ 10</span>
+              </div>
+              <div class="cgpa-text-side">
+                <strong>Academic Standing: 7.88 / 10.0 GPA</strong>
+                <p>Concurrent Bachelor of Science program in Data Science and Applications at IIT Madras.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Achievements Card -->
+          <div class="editorial-card cert-card reveal-on-scroll">
+            <div class="card-tag">ACHIEVEMENTS</div>
+            <div class="cert-icon-box">🏆</div>
+            <h3 class="cert-title">2nd Position — TechFusion Hackathon</h3>
+            <p class="cert-desc">Secured 2nd Position in TechFusion Hackathon at Katihar Engineering College (January
+              2026), while pursuing dual academic programs in Computer Science Engineering and Data Science.</p>
+            <div class="cert-status-badge">
+              <span class="status-dot green"></span> Katihar Engineering College • Jan 2026
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION: Dramatic Editorial Poster Inspired by Reference Image -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-poster-frame reveal-on-scroll">
+          <div class="poster-top-header">
+            <div class="poster-heading-wrap">
+              <span class="poster-kicker">INITIATE COLLABORATION</span>
+              <h2 class="poster-main-title">LET'S WORK<br><span class="accent-title">TOGETHER</span></h2>
+            </div>
+            <p class="poster-subtext">
+              Based in Begusarai, Bihar, India — seeking roles in Software Development, Data Science, or Machine
+              Learning.
+            </p>
+          </div>
+
+          <div class="poster-content-grid">
+            <!-- Left: Direct Contact Information Cards -->
+            <div class="poster-info-col">
+              <!-- Email Card -->
+              <a href="mailto:jeevanprem01@gmail.com" class="contact-channel-card">
+                <div class="channel-icon-wrap">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                    <polyline points="22,6 12,13 2,6" />
+                  </svg>
+                </div>
+                <div class="channel-details">
+                  <span class="channel-label">EMAIL ADDRESS</span>
+                  <span class="channel-val">jeevanprem01@gmail.com</span>
+                </div>
+                <div class="channel-arrow">↗</div>
+              </a>
+
+              <!-- Phone Card -->
+              <a href="tel:7667410371" class="contact-channel-card">
+                <div class="channel-icon-wrap">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                </div>
+                <div class="channel-details">
+                  <span class="channel-label">DIRECT PHONE</span>
+                  <span class="channel-val">7667410XXX</span>
+                </div>
+                <div class="channel-arrow">↗</div>
+              </a>
+
+              <!-- LinkedIn Card -->
+              <a href="https://www.linkedin.com/in/jeevanprem" target="_blank" rel="noopener noreferrer"
+                class="contact-channel-card">
+                <div class="channel-icon-wrap">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                    <rect x="2" y="9" width="4" height="12" />
+                    <circle cx="4" cy="4" r="2" />
+                  </svg>
+                </div>
+                <div class="channel-details">
+                  <span class="channel-label">LINKEDIN PROFILE</span>
+                  <span class="channel-val">linkedin.com/in/jeevanprem</span>
+                </div>
+                <div class="channel-arrow">↗</div>
+              </a>
+
+              <!-- GitHub Card -->
+              <a href="https://github.com/jeevanprem" target="_blank" rel="noopener noreferrer"
+                class="contact-channel-card">
+                <div class="channel-icon-wrap">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                  </svg>
+                </div>
+                <div class="channel-details">
+                  <span class="channel-label">GITHUB REPOSITORY</span>
+                  <span class="channel-val">github.com/jeevanprem</span>
+                </div>
+                <div class="channel-arrow">↗</div>
+              </a>
+            </div>
+
+            <!-- Right: Reference Poster Style Cutout Portrait & Brand Badge -->
+            <div class="poster-visual-col">
+              <div class="contact-avatar-card">
+                <div class="avatar-ring-frame">
+                  <img src="ezgif-2dbe19f5f2783d46-jpg/ezgif-frame-147.jpg" alt="Jeevan Prem"
+                    class="contact-avatar-img">
+                  <div class="avatar-glow"></div>
+                </div>
+                <div class="contact-signature">
+                  <span class="sig-name">JEEVAN PREM</span>
+                  <span class="sig-role">CSE STUDENT • DATA SCIENCE • ML</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- LUXURY FOOTER -->
+  <footer class="luxury-footer">
+    <div class="container footer-container">
+      <div class="footer-brand-side">
+        <h3 class="footer-logo">JEEVAN PREM</h3>
+        <p class="footer-tagline">COMPUTER SCIENCE ENGINEERING • DATA SCIENCE • MACHINE LEARNING</p>
+      </div>
+
+      <div class="footer-links-side">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <p class="copyright">© 2026 Jeevan Prem. All rights reserved.</p>
+        <a href="#hero" class="back-to-top" aria-label="Back to top">
+          <span>Back to Top</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
